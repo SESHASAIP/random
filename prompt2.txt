@@ -1,0 +1,15 @@
+Turn our discussion into a clear Spec for [feature / component / change].
+
+Include only what we have already decided. Do not invent new design.
+
+Structure it as:
+
+1. Goal (1–2 sentences)
+2. Scope and Non-goals
+3. Key Decisions (with short rationale)
+4. Interfaces / Contracts (inputs, outputs, data shapes, APIs)
+5. Constraints and Invariants (must / must-not)
+6. Acceptance Criteria / Edge cases
+7. Open questions (if any remain)
+
+Keep it concise and precise. Prefer clarity over completeness of implementation detail.
